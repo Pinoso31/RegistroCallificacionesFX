@@ -33,6 +33,14 @@
          </font>
       </Label>
       <ComboBox fx:id="cmbCurso" layoutX="166.0" layoutY="142.0" prefHeight="22.0" prefWidth="276.0" promptText="Seleccione un curso">
+         <items>
+            <FXCollections fx:factory="observableArrayList">
+               <String fx:value="Programación de Aplicaciones de Escritorio" />
+               <String fx:value="Administración de Bases de Datos" />
+               <String fx:value="Tecnología de Redes" />
+               <String fx:value="Calculo 1" />
+            </FXCollections>
+         </items>
       </ComboBox>
       <Label layoutX="28.0" layoutY="182.0" text="Temas de interés ">
          <font>
@@ -72,7 +80,7 @@
          <ToggleGroup fx:id="grupoModalidad"/>
       </fx:define>
 
-      <RadioButton fx:id="rbPrescencial" layoutX="29.0" layoutY="504.0" mnemonicParsing="false" text="Prescencial" toggleGroup="grupoModalidad" />
+      <RadioButton fx:id="rbPrescencial" layoutX="29.0" layoutY="504.0" mnemonicParsing="false" text="Prescencial" />
       <RadioButton fx:id="rbVirtual" layoutX="127.0" layoutY="504.0" mnemonicParsing="false" text="Virtual" toggleGroup="grupoModalidad" />
       <RadioButton fx:id="rbHibrida" layoutX="202.0" layoutY="504.0" mnemonicParsing="false" text="Hibrida" toggleGroup="grupoModalidad" />
       <Button fx:id="btnRegistrarInscripcion" layoutX="176.0" layoutY="553.0" mnemonicParsing="false" text="Registrar inscripcion" />
