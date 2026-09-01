@@ -76,13 +76,33 @@
          </font>
       </Label>
 
+
       <fx:define>
-         <ToggleGroup fx:id="grupoModalidad"/>
+         <ToggleGroup fx:id="groupModality"/>
       </fx:define>
 
-      <RadioButton fx:id="rbPrescencial" layoutX="29.0" layoutY="504.0" mnemonicParsing="false" text="Prescencial" />
-      <RadioButton fx:id="rbVirtual" layoutX="127.0" layoutY="504.0" mnemonicParsing="false" text="Virtual" toggleGroup="grupoModalidad" />
-      <RadioButton fx:id="rbHibrida" layoutX="202.0" layoutY="504.0" mnemonicParsing="false" text="Hibrida" toggleGroup="grupoModalidad" />
-      <Button fx:id="btnRegistrarInscripcion" layoutX="176.0" layoutY="553.0" mnemonicParsing="false" text="Registrar inscripcion" />
+      <RadioButton fx:id="rbPrescencial"
+                   layoutX="29.0"
+                   layoutY="504.0"
+                   mnemonicParsing="false"
+                   text="Prescencial"
+                  toggleGroup="$groupModality" />
+
+      <RadioButton fx:id="rbVirtual"
+                   layoutX="127.0" layoutY="504.0"
+                   mnemonicParsing="false" text="Virtual"
+                   toggleGroup="$groupModality" />
+
+      <RadioButton fx:id="rbHibrida"
+                   layoutX="202.0" layoutY="504.0"
+                   mnemonicParsing="false"
+                   text="Hibrida"
+                   toggleGroup="$groupModality" />
+
+      <Button fx:id="btnRegistrarInscripcion"
+              layoutX="176.0" layoutY="553.0"
+              mnemonicParsing="false"
+              text="Registrar inscripcion" />
+
    </children>
 </AnchorPane>
