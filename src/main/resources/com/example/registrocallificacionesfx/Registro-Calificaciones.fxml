@@ -13,14 +13,14 @@
 <?import javafx.scene.text.Font?>
 
 <?import javafx.scene.control.ToggleGroup?>
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="664.0" prefWidth="602.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="589.0" prefWidth="458.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
    <children>
-      <Label layoutX="191.0" layoutY="41.0" text="Inscripcion a curso extracurricular">
+      <Label layoutX="130.0" layoutY="35.0" text="Inscripcion a curso extracurricular">
          <font>
             <Font name="Serif Regular" size="16.0" />
          </font>
       </Label>
-      <Label layoutX="163.0" layoutY="69.0" text="Complete la informacion para registrar al estudiante" />
+      <Label layoutX="114.0" layoutY="62.0" text="Complete la informacion para registrar al estudiante" />
       <Label layoutX="28.0" layoutY="103.0" text="Nombre del estudiante :">
          <font>
             <Font name="Serif Regular" size="14.0" />
@@ -33,17 +33,7 @@
          </font>
       </Label>
       <ComboBox fx:id="cmbCurso" layoutX="166.0" layoutY="142.0" prefHeight="22.0" prefWidth="276.0" promptText="Seleccione un curso">
-         <items>
-            <FXCollections fx:factory="observableArrayList">
-               <String fx:value="Administracion y gestion de bases de datos" />
-               <String fx:value="Calculo 1" />
-               <String fx:value="Tecnologia de redes 2" />
-               <String fx:value="Educacion ambiental" />
-               <String fx:value="Programacion de apliciones de escritorio" />
-            </FXCollections>
-         </items>
       </ComboBox>
-
       <Label layoutX="28.0" layoutY="182.0" text="Temas de interés ">
          <font>
             <Font name="Segoe UI Black" size="12.0" />
@@ -51,7 +41,7 @@
       </Label>
       <Label layoutX="28.0" layoutY="213.0" text="Puede seleccionar uno o varios temas." />
 
-      <ListView fx:id="lstTemas" layoutX="29.0" layoutY="239.0" prefHeight="111.0" prefWidth="517.0">
+      <ListView fx:id="lstTemas" layoutX="29.0" layoutY="239.0" prefHeight="111.0" prefWidth="421.0">
          <items>
             <FXCollections fx:factory="observableArrayList">
                <String fx:value="Administracion y gestion de bases de datos" />
@@ -77,6 +67,7 @@
             <Font name="Segoe UI Black" size="12.0" />
          </font>
       </Label>
+
       <fx:define>
          <ToggleGroup fx:id="grupoModalidad"/>
       </fx:define>
@@ -84,7 +75,6 @@
       <RadioButton fx:id="rbPrescencial" layoutX="29.0" layoutY="504.0" mnemonicParsing="false" text="Prescencial" toggleGroup="grupoModalidad" />
       <RadioButton fx:id="rbVirtual" layoutX="127.0" layoutY="504.0" mnemonicParsing="false" text="Virtual" toggleGroup="grupoModalidad" />
       <RadioButton fx:id="rbHibrida" layoutX="202.0" layoutY="504.0" mnemonicParsing="false" text="Hibrida" toggleGroup="grupoModalidad" />
-
-      <Button fx:id="btnRegistrarInscripcion" layoutX="224.0" layoutY="535.0" mnemonicParsing="false" text="Registrar inscripcion" />
+      <Button fx:id="btnRegistrarInscripcion" layoutX="176.0" layoutY="553.0" mnemonicParsing="false" text="Registrar inscripcion" />
    </children>
 </AnchorPane>
